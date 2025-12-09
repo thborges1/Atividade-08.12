@@ -1,0 +1,14 @@
+C:\Users\492137624\Downloads\Aula 08.12\bin\Debug\net8.0\Aula 08.12.exe
+C:\Users\492137624\Downloads\Aula 08.12\bin\Debug\net8.0\Aula 08.12.deps.json
+C:\Users\492137624\Downloads\Aula 08.12\bin\Debug\net8.0\Aula 08.12.runtimeconfig.json
+C:\Users\492137624\Downloads\Aula 08.12\bin\Debug\net8.0\Aula 08.12.dll
+C:\Users\492137624\Downloads\Aula 08.12\bin\Debug\net8.0\Aula 08.12.pdb
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\Aula 08.12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\Aula 08.12.AssemblyInfoInputs.cache
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\Aula 08.12.AssemblyInfo.cs
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\Aula 08.12.csproj.CoreCompileInputs.cache
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\Aula 08.12.dll
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\refint\Aula 08.12.dll
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\Aula 08.12.pdb
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\Aula 08.12.genruntimeconfig.cache
+C:\Users\492137624\Downloads\Aula 08.12\obj\Debug\net8.0\ref\Aula 08.12.dll
